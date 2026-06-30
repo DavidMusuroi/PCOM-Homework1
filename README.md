@@ -1,3 +1,9 @@
+# Detalii
+
+Enunțul complet al temei se poate găsi la urmatorul link : https://pcom.pages.upb.ro/tema1/
+
+## Implementare
+
 Subiectul 1
 
 M-am folosit de implementarea de la laboratorul 4 : am verificat checksum-ul, am cautat best route-ul cu LPM, am verificat ca ttl-ul sa fie > 1 si l-am decrementat si dupa am trimis pachetul
